@@ -4,28 +4,26 @@
 
 A free river crossing map and a short rescue encounter for one evening. There are three ways across: the bridge, the tunnel and the ferry.
 
-This is a map pack with a scene file, not an installable module, so there is no manifest URL.
+## Install in Foundry VTT
 
-## What you get
+1. In Foundry, open Add-on Modules and click Install Module.
+2. Paste this manifest URL and click Install:
 
-| File | What it is |
-| --- | --- |
-| `maps/dry.jpg` | The map without a grid, 3200 × 2000 |
-| `maps/dry-grid.jpg` | The same map with the grid drawn on it |
-| `Dry-Crossing.json` | A scene file for Foundry VTT |
-| `Start.md` | The encounter: goal, four beats and three endings |
-| `Inventory.md` | How the files were made |
+   `https://github.com/Aneeqkhan29/floodgate-last-ferry-free/releases/latest/download/module.json`
+3. Open your world and enable **Floodgate Crossing: The Last Ferry (Free)** under Manage Modules.
+4. Open the Scenes tab and click **Add The Last Ferry**.
 
-The map is 32 × 20 squares at 100 pixels, 5 feet per square.
+You get the Dry Crossing scene and a four-page guide in the Journal. Only the GM sees the button and the guide. Clicking again opens the ones you already have, so you do not get copies.
 
-## Set it up in Foundry VTT
+The scene has no walls, and token vision is off. If you delete the module, the scene stays in your world but loses its map picture.
 
-1. Download the ZIP from the [latest release](https://github.com/Aneeqkhan29/floodgate-last-ferry-free/releases/latest) and unpack it.
-2. Make a folder named `floodgate-free` in your Foundry `Data` folder and copy `maps/dry.jpg` into it.
-3. In your world, create an empty scene.
-4. Right-click the scene in the sidebar, choose Import Data and pick `Dry-Crossing.json`.
+Tested on Foundry VTT 14.371 with D&D 5e 6.1.2. It uses no game system rules.
 
-Tested on Foundry VTT 14.371 with D&D 5e 6.1.2. For other tabletops, use the image with the sizes above.
+## Other tabletops
+
+Download `Floodgate-free` from the [latest release](https://github.com/Aneeqkhan29/floodgate-last-ferry-free/releases/latest). It has the same map with and without a grid, the guide as a text file (`Start.md`) and a Foundry scene file for setting it up by hand.
+
+The map is 3200 × 2000 pixels: 32 × 20 squares at 100 pixels, 5 feet per square.
 
 ## Use
 

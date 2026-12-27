@@ -1,5 +1,5 @@
 # Floodgate Crossing • The Last Ferry
-### Dry crossing | 0.9.1 | A standalone encounter for one evening
+### Dry crossing | 0.9.2 | A standalone encounter for one evening
 
 A ferry bell knocks once in the fog. Across the river a child holds up a lantern. On this bank, three masked collectors are nailing a price list to the bridge. The last entry is a name.
 

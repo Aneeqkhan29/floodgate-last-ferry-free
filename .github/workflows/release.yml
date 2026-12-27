@@ -13,7 +13,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          version="${GITHUB_REF_NAME#v}"
-          head -1 CHANGELOG.md | grep -qx "## $version"
+          id=$(jq -r .id module.json)
+          version=$(jq -r .version module.json)
+          test "$GITHUB_REF_NAME" = "v$version"
+          zip -r "$id-$version.zip" module.json README.md CHANGELOG.md Inventory.md scripts maps
           zip -r "Floodgate-free-$version.zip" Start.md Inventory.md Dry-Crossing.json maps
-          gh release create "$GITHUB_REF_NAME" "Floodgate-free-$version.zip" --title "$GITHUB_REF_NAME" --notes-file CHANGELOG.md
+          gh release create "$GITHUB_REF_NAME" module.json "$id-$version.zip" "Floodgate-free-$version.zip" --title "$GITHUB_REF_NAME" --notes-file CHANGELOG.md
