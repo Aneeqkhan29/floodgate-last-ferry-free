@@ -1,0 +1,4 @@
+# Asset register | internal prototype
+All included map variants, water marks, gate symbol, boat, roofs, foliage, textures and grid lines are original procedural drawings generated for this project from geometric primitives and seeded noise. Source is atlas.py in the private handoff. No sampled maps, external tiles, fonts, logos, icons, audio or stock files. AI-assisted code and text. No human illustration claim. Python, Pillow and NumPy were used as tools and are not bundled. Any included module code is project-authored. No Foundry software or system content is included.
+
+Intended end-user terms for review by the publisher before release: use and modify for your own tabletop sessions, including private player display. No separate resale or redistribution of pack files. Commercial clearance, final customer terms and marketplace review remain with the publisher.

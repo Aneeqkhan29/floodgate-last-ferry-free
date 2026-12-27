@@ -1,0 +1,32 @@
+{
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2"
+  },
+  "initialLevel": "defaultLevel0000",
+  "name": "Dry Crossing",
+  "width": 3200,
+  "height": 2000,
+  "padding": 0,
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2
+  },
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Level",
+      "background": {
+        "src": "floodgate-free/dry.jpg"
+      }
+    }
+  ],
+  "tokenVision": false
+}
