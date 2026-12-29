@@ -1,3 +1,7 @@
+## 0.9.3
+
+- The project moved to a new GitHub address: github.com/NovaScriptsVTT. All links are updated. Nothing else changed.
+
 ## 0.9.2
 
 - Now a Foundry VTT 14 module: install it with the manifest URL.
